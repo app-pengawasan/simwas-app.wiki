@@ -3,6 +3,6 @@
 2. [What Is SIMWAS For?](#)
 3. [What Problem Does SIMWAS Solve?](#)
 
-# What Is SIMWAS?
-# What Is SIMWAS For?
-# What Problem Does SIMWAS Solve?
+## What Is SIMWAS?
+## What Is SIMWAS For?
+## What Problem Does SIMWAS Solve?
