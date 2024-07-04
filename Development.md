@@ -1,4 +1,3 @@
-## Development
 
 1. [Architecture](#architecture)
 2. [Technology Stack](#technology-stack)

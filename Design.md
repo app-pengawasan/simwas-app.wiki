@@ -1,4 +1,3 @@
-## Design
 
 ### Diagram Design
 * [Use Case Diagram](https://app-pengawasan.github.io/simwas-docs/)

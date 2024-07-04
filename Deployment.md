@@ -1,5 +1,4 @@
-## Deployment
-Deployment is the process of taking a developed application and making it available to users. This can be done in a variety of ways, depending on the type of application and the needs of the users. In this section, we will discuss some common deployment methods, including virtual private servers, Docker, and cPanel. Pleas see [Laravel Deployment](https://laravel.com/docs/9.x/deployment) for more information.
+
 * [Virtual Private Server](#virtual-private-server)
 * [Docker](#docker)
 * [cPanel](#cpanel)
